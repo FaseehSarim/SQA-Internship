@@ -44,4 +44,4 @@ Future assignments will be added in numbered folders (02-, 03-, etc.) so everyth
 ---
 
 **Student:** Faseeh Ur Rahman  
-**Track:** Manual Testing / QA Internship
+**Track:**  SQA Internship
