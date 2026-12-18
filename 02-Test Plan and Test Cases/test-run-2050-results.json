@@ -1,0 +1,809 @@
+{
+  "testRun": {
+    "id": 2050,
+    "name": "Online Book Store - Run 1",
+    "status": "completed",
+    "executionDate": "2026-12-18T13:47:24.338Z"
+  },
+  "executions": [
+    {
+      "id": "exec-0",
+      "testCaseId": 70256,
+      "testCaseNumber": 2,
+      "testCaseName": "TC-002: Register with an already registered email",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7193
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-1",
+      "testCaseId": 70260,
+      "testCaseNumber": 6,
+      "testCaseName": "TC-006: Login with valid credentials",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7194
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-2",
+      "testCaseId": 70261,
+      "testCaseNumber": 7,
+      "testCaseName": "TC-007: Login with a wrong password",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7194
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-3",
+      "testCaseId": 70265,
+      "testCaseNumber": 11,
+      "testCaseName": "TC-011: Catalog shows 12 books per page",
+      "sectionPaths": [
+        "Catalog"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7197
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Page shows 3,6 or 9 items per page.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-4",
+      "testCaseId": 70258,
+      "testCaseNumber": 4,
+      "testCaseName": "TC-004: Register with empty required fields",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7193
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-5",
+      "testCaseId": 70259,
+      "testCaseNumber": 5,
+      "testCaseName": "TC-005: Register with an invalid email format",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7193
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-6",
+      "testCaseId": 70262,
+      "testCaseNumber": 8,
+      "testCaseName": "TC-008: Login with an unregistered email",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7194
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-7",
+      "testCaseId": 70264,
+      "testCaseNumber": 10,
+      "testCaseName": "TC-010: Logout ends the session",
+      "sectionPaths": [
+        "Logout"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7196
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-8",
+      "testCaseId": 70266,
+      "testCaseNumber": 12,
+      "testCaseName": "TC-012: Navigate to the next catalog page",
+      "sectionPaths": [
+        "Catalog"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7197
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-9",
+      "testCaseId": 70267,
+      "testCaseNumber": 13,
+      "testCaseName": "TC-013: Filter the catalog by category",
+      "sectionPaths": [
+        "Catalog"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7197
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-10",
+      "testCaseId": 70268,
+      "testCaseNumber": 14,
+      "testCaseName": "TC-014: Sort the catalog by price",
+      "sectionPaths": [
+        "Catalog"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7197
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-11",
+      "testCaseId": 70269,
+      "testCaseNumber": 15,
+      "testCaseName": "TC-015: Search by book title",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7198
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-12",
+      "testCaseId": 70270,
+      "testCaseNumber": 16,
+      "testCaseName": "TC-016: Search by ISBN",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7198
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-13",
+      "testCaseId": 70263,
+      "testCaseNumber": 9,
+      "testCaseName": "TC-009: Account locks after 5 failed logins",
+      "sectionPaths": [
+        "Account Lockout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7195
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "partial",
+      "duration": 0,
+      "notes": "Not able to login after multiple attempts but no notification message or warning for user to understand what is going on.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-14",
+      "testCaseId": 70271,
+      "testCaseNumber": 17,
+      "testCaseName": "TC-017: Search with no matching results",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7198
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-15",
+      "testCaseId": 70272,
+      "testCaseNumber": 18,
+      "testCaseName": "TC-018: Search with an empty keyword",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7198
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-16",
+      "testCaseId": 70257,
+      "testCaseNumber": 3,
+      "testCaseName": "TC-003: Register with a weak password",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7193
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Added abc123 and password was accepted.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-17",
+      "testCaseId": 70273,
+      "testCaseNumber": 19,
+      "testCaseName": "TC-019: View book details",
+      "sectionPaths": [
+        "Book Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7199
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-05",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-18",
+      "testCaseId": 70274,
+      "testCaseNumber": 20,
+      "testCaseName": "TC-020: Out-of-stock book cannot be added to cart",
+      "sectionPaths": [
+        "Book Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7199
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-05",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-19",
+      "testCaseId": 70275,
+      "testCaseNumber": 21,
+      "testCaseName": "TC-021: Add an in-stock book to the cart",
+      "sectionPaths": [
+        "Add to Cart"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7200
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-20",
+      "testCaseId": 70276,
+      "testCaseNumber": 22,
+      "testCaseName": "TC-022: Adding the same book twice increases quantity",
+      "sectionPaths": [
+        "Add to Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7200
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-21",
+      "testCaseId": 70277,
+      "testCaseNumber": 23,
+      "testCaseName": "TC-023: Quantity above the limit is rejected",
+      "sectionPaths": [
+        "Add to Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7200
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-22",
+      "testCaseId": 70278,
+      "testCaseNumber": 24,
+      "testCaseName": "TC-024: Update quantity recalculates totals",
+      "sectionPaths": [
+        "Manage Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7201
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-23",
+      "testCaseId": 70279,
+      "testCaseNumber": 25,
+      "testCaseName": "TC-025: Remove an item from the cart",
+      "sectionPaths": [
+        "Manage Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7201
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-24",
+      "testCaseId": 70280,
+      "testCaseNumber": 26,
+      "testCaseName": "TC-026: Empty cart disables checkout",
+      "sectionPaths": [
+        "Manage Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7201
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-25",
+      "testCaseId": 70281,
+      "testCaseNumber": 27,
+      "testCaseName": "TC-027: Checkout with Cash on Delivery",
+      "sectionPaths": [
+        "Checkout"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7202
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-26",
+      "testCaseId": 70282,
+      "testCaseNumber": 28,
+      "testCaseName": "TC-028: Checkout with a valid credit card",
+      "sectionPaths": [
+        "Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7202
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-27",
+      "testCaseId": 70283,
+      "testCaseNumber": 29,
+      "testCaseName": "TC-029: Checkout with missing shipping fields",
+      "sectionPaths": [
+        "Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7202
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-28",
+      "testCaseId": 70284,
+      "testCaseNumber": 30,
+      "testCaseName": "TC-030: Checkout with an invalid card number",
+      "sectionPaths": [
+        "Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7202
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-29",
+      "testCaseId": 70285,
+      "testCaseNumber": 31,
+      "testCaseName": "TC-031: Order confirmation shows correct details",
+      "sectionPaths": [
+        "Order Confirmation"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7203
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-09",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-30",
+      "testCaseId": 70286,
+      "testCaseNumber": 32,
+      "testCaseName": "TC-032: View order history and order details",
+      "sectionPaths": [
+        "Order History"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7204
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-10",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-31",
+      "testCaseId": 70287,
+      "testCaseNumber": 33,
+      "testCaseName": "TC-033: User cannot open another user's order",
+      "sectionPaths": [
+        "Order History"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7204
+      ],
+      "automationFlags": [],
+      "jiraReference": "NFR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-32",
+      "testCaseId": 70255,
+      "testCaseNumber": 1,
+      "testCaseName": "TC-001: Register with valid details",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7193
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 387,
+      "executedByName": "Faseeh Ur Rahman",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    }
+  ],
+  "summary": {
+    "total": 33,
+    "passed": 30,
+    "failed": 2,
+    "skipped": 0,
+    "duration": 0
+  }
+}
