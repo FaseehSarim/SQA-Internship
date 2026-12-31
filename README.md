@@ -13,6 +13,7 @@ My assignments from the 10Pearls SQA internship.
 | 2 | Test Plan and Test Cases | Testworthy, Word, Excel | [Open](./02-Test%20Plan%20and%20Test%20Cases) |
 | 3 | Bug Reporting | Excel | [Open](./03-Bug-Reporting) |
 | 4 | API Testing | Postman, JMeter | [Open](./04-API-Testing) |
+| 5 | UI Test Automation | Playwright, JavaScript | [Open](./05-Playwright%20Automation%20Project) |
 
 ## 1. Requirement Analysis
 
@@ -35,3 +36,11 @@ Functional testing of the JSONPlaceholder API in Postman (GET, POST, PUT, DELETE
 **Results:** 21 of 21 Postman tests passed. JMeter ran 50 samples with a 52 ms average response time and 0% errors.
 
 See the [run instructions](./04-API-Testing/README.md).
+
+## 5. UI Test Automation
+
+End-to-end UI tests for Daraz.pk using Playwright and the Page Object Model, covering search, brand and price filters, product details and a Free Shipping check.
+
+**Results:** 7 of 7 tests passed.
+
+See the [run instructions](./05-Playwright%20Automation%20Project/README.md).
